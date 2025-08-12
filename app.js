@@ -1,6 +1,6 @@
 
 import express from 'express';
-import mocksRouter from './routes/mocks.router.js';
+import mocksRouter from './routes/mocksRouter.js';
 import usersRouter from './src/routes/usersRouter.js'
 import petsRouter from './src/routes/petsRouter.js'
 
